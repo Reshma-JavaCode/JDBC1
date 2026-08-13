@@ -1,6 +1,6 @@
 package com.b72.DA;
 
-import com.model.Student;
+import com.b72.model.Student;
 
 public interface DataAccessInterface {
 

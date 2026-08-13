@@ -2,7 +2,7 @@ package com.b72.main;
 
 import java.util.Scanner;
 import com.b72.DA.DataAccess;
-import com.model.Student;
+import com.b72.model.Student;
 
 public class JDBCOperations {
 

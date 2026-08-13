@@ -6,8 +6,8 @@ import java.sql.ResultSet;
 import java.sql.SQLException;
 import java.util.Scanner;
 
+import com.b72.model.Student;
 import com.b72.utility.DBConnection;
-import com.model.Student;
 
 public class DataAccess implements DataAccessInterface {
 

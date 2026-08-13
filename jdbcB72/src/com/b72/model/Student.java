@@ -1,4 +1,4 @@
-package com.model;
+package com.b72.model;
 
 //POJO 
 public class Student {
