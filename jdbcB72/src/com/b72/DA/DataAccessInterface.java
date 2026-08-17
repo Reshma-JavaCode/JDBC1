@@ -6,7 +6,8 @@ public interface DataAccessInterface {
 
 	void insertStudent(Student s);
 	void displayStudent();
-	void UpdateStudent();
-	void deleteStudent();
+	boolean getStudentById(int sno);
+	void UpdateStudent(int sno,Student s);	
+	void deleteStudent(int sno);
 	
 }

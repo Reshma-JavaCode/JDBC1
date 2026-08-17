@@ -10,9 +10,11 @@ public class JDBCOperations {
 
 		Scanner sc=new Scanner(System.in);
 		DataAccess obj=new DataAccess();
+		Student s=new Student();
+	//	System.out.println(obj.getStudentById(11));
 		
 		//obj.insertStudent();
-		//obj.displayStudent();
+	//	obj.displayStudent();
 		
 		boolean status=true;
 		
@@ -31,14 +33,38 @@ public class JDBCOperations {
 			String name = sc.next();
 			System.out.println("Enter Student marks:");
 			int marks = sc.nextInt();
-			Student s=new Student();
+			
 			s.setSname(name);
 			s.setMarks(marks);
 			obj.insertStudent(s);
 		}
 		case 2->obj.displayStudent();
-		case 3->obj.UpdateStudent();
-		case 4->obj.deleteStudent();
+		case 3->
+		{
+			System.out.println("Enter Student id to update:");
+			int id=sc.nextInt();
+			
+			if(obj.getStudentById(id)==true)
+			{
+				System.out.println("Enter Student name: ");
+				s.setSname(sc.next());
+				System.out.println("Enter Student marks:");
+				s.setMarks(sc.nextInt());
+				obj.UpdateStudent(id,s);
+			}	
+			else
+			{
+				System.out.println("Student ID not found !!!");
+			}
+		}
+		case 4->
+		{
+			System.out.println("Enter Student id to update:");
+			int id=sc.nextInt();
+		
+			obj.deleteStudent(id);
+		
+		}
 		case 5->{
 			status=false;
 			 System.out.println("Thank you!");
